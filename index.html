@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio acadêmico e profissional de estudante de Ciência da Computação.">
+    <title>Meu Portfólio | Ciência da Computação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a class="logo" href="#inicio">&lt;/&gt; Portfólio</a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">☀️</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="eyebrow">CIÊNCIA DA COMPUTAÇÃO • TECNOLOGIA</p>
+                    <h1>Olá, eu sou <span>David</span>.</h1>
+                    <h2>Estudante de Ciência da Computação com interesse em tecnologia e segurança.</h2>
+                    <p>
+                        Este portfólio apresenta minha trajetória acadêmica, projetos de estudo
+                        e experiências práticas com programação, desenvolvimento web e segurança da informação.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projetos" class="btn primary">Ver projetos</a>
+                        <a href="#contato" class="btn secondary">Entrar em contato</a>
+                    </div>
+                </div>
+
+                <div class="hero-card reveal">
+                    <div class="terminal">
+                        <div class="terminal-bar">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="code-green">$</span> who am i</p>
+                            <p class="output">Estudante de Computação</p>
+                            <p><span class="code-green">$</span> interests</p>
+                            <p class="output">Cybersecurity • Web • Software</p>
+                            <p><span class="code-green">$</span> status</p>
+                            <p class="output">Sempre aprendendo...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">SOBRE MIM</p>
+                    <h2>Construindo conhecimento através da prática.</h2>
+                </div>
+
+                <div class="about-grid">
+                    <article class="about-card reveal">
+                        <h3>Quem sou</h3>
+                        <p>
+                            Sou estudante de Ciência da Computação e tenho interesse em compreender
+                            como sistemas, aplicações e redes funcionam. Gosto de transformar conceitos
+                            estudados em projetos práticos.
+                        </p>
+                    </article>
+
+                    <article class="about-card reveal">
+                        <h3>Habilidades</h3>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>C</span>
+                            <span>C++</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>SQL</span>
+                            <span>Git/GitHub</span>
+                        </div>
+                    </article>
+
+                    <article class="about-card reveal">
+                        <h3>Objetivo</h3>
+                        <p>
+                            Continuar desenvolvendo minhas habilidades técnicas e construir uma carreira
+                            na área de tecnologia, com especial interesse em segurança da informação.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="section projects-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">PROJETOS</p>
+                    <h2>Projetos e estudos em destaque.</h2>
+                    <p>Use os filtros para visualizar diferentes áreas.</p>
+                </div>
+
+                <div class="filters reveal" role="group" aria-label="Filtros de projetos">
+                    <button class="filter active" data-filter="todos">Todos</button>
+                    <button class="filter" data-filter="web">Web</button>
+                    <button class="filter" data-filter="seguranca">Segurança</button>
+                    <button class="filter" data-filter="dados">Dados</button>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal" data-category="web">
+                        <div class="project-icon">&lt;/&gt;</div>
+                        <p class="project-type">DESENVOLVIMENTO WEB</p>
+                        <h3>E-commerce com API</h3>
+                        <p>
+                            Projeto acadêmico de uma loja virtual utilizando HTML, CSS e JavaScript,
+                            com integração a uma API pública para exibição dinâmica de produtos.
+                        </p>
+                        <div class="tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="dados">
+                        <div class="project-icon">⌁</div>
+                        <p class="project-type">DADOS / IA</p>
+                        <h3>CRM com análise preditiva</h3>
+                        <p>
+                            Proposta acadêmica de uma plataforma de CRM com análise de dados
+                            para apoiar decisões e identificar padrões de comportamento de clientes.
+                        </p>
+                        <div class="tags">
+                            <span>Python</span><span>Dados</span><span>IA</span><span>SQL</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="seguranca">
+                        <div class="project-icon">◈</div>
+                        <p class="project-type">SEGURANÇA</p>
+                        <h3>Estudo de Pentest</h3>
+                        <p>
+                            Trabalho acadêmico sobre testes de segurança, gerenciamento de arquivos,
+                            redes sem fio, ameaças e medidas de proteção.
+                        </p>
+                        <div class="tags">
+                            <span>Pentest</span><span>Redes</span><span>NIST</span><span>ISO 27001</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section contact-section">
+            <div class="container contact-grid">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">CONTATO</p>
+                    <h2>Vamos conversar?</h2>
+                    <p>
+                        Para contatos profissionais, utilize os canais abaixo.
+                        Substitua os links pelos seus endereços antes de publicar.
+                    </p>
+                </div>
+
+                <div class="contact-card reveal">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span>GitHub</span><strong>↗</strong>
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span>LinkedIn</span><strong>↗</strong>
+                    </a>
+                    <a href="mailto:davidgomezzz220@gmail.com" class="contact-link">
+                        <span>E-mail profissional</span><strong>✉</strong>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="year"></span> David. Desenvolvido com HTML, CSS, JavaScript e apoio de IA.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
